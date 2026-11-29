@@ -1,25 +1,25 @@
 class Focus < Formula
   desc "Was ist heute dran? Aufgaben nach dringend und wichtig, im Terminal."
   homepage "https://github.com/kleineLoesungen/cli-focus"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.0/focus-aarch64-apple-darwin.tar.xz"
-      sha256 "7d06892a94e46f183b3ef2d8928e2ede0cab43dc36a0a41fc935c96785d4117e"
+      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.1/focus-aarch64-apple-darwin.tar.xz"
+      sha256 "1a955236a9ba8cd493034017b8e6cfd497da1d188d3b9edcd89cf411cb618f8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.0/focus-x86_64-apple-darwin.tar.xz"
-      sha256 "cf035d7e2dd891e257f099eb3d5f7072c3952fe5dbfda3112e7c81b7ed24dd0d"
+      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.1/focus-x86_64-apple-darwin.tar.xz"
+      sha256 "ea95ca142b59a980348118924b3e8bc1a0d2b26beb14b6c95f56a2fffe41b329"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.0/focus-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "fc11a2f54d12172667e028c0998d926dfea35d536324472e20dc8169a555c7dd"
+      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.1/focus-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9dabb8a9f5b8c6310511d3d5e0dc6dab8d9a4343807d3ad97a7e5df017cb05e6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.0/focus-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3fc009c6ead3f66e0fb8ddda715b6a48f7115dd204ae068f6422a9f76c71210b"
+      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.1/focus-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c08b4ad56b649c3fa02b4495eab54b2d75857a47f162aa031396086106aa486a"
     end
   end
   license "GPL-3.0-or-later"
