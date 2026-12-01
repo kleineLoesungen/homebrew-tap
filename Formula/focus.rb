@@ -1,25 +1,25 @@
 class Focus < Formula
   desc "Was ist heute dran? Aufgaben nach dringend und wichtig, im Terminal."
-  homepage "https://github.com/kleineLoesungen/cli-focus"
-  version "0.3.3"
+  homepage "https://kleineloesungen.github.io/cli-focus/"
+  version "0.3.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.3/focus-aarch64-apple-darwin.tar.xz"
-      sha256 "0d21671784777ab67b808e68e6e150944ae8a9387f3f7b614a0cf6456be9a212"
+      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.4/focus-aarch64-apple-darwin.tar.xz"
+      sha256 "9b67a4e92d44d0836aa5e8da25992609c1062a772a6dc278bc91d5a42ec7a275"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.3/focus-x86_64-apple-darwin.tar.xz"
-      sha256 "35f690d59179c8a040d59040562986a2da18b6a4b5607df5fa58ff9b1a93d9e3"
+      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.4/focus-x86_64-apple-darwin.tar.xz"
+      sha256 "ed437b18e1c00b6ffdf91b0c83f4181363ea921d3275ea58380c2b987378b912"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.3/focus-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e04d02beb0cc0e924dc9a0e443e2e678dc00c5349c5aee98a1779ef07e8ebefa"
+      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.4/focus-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bf4e7e9c4b9d242b1f9469eb7887a61687218e8e8bac78a05587451edb429e2c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.3/focus-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "712cb9c118f0bc741e630f477a165eca8796e188de6d60aef83ce824c6a131c8"
+      url "https://github.com/kleineLoesungen/cli-focus/releases/download/v0.3.4/focus-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e70fd4428bb7ad2992c3b2bcf5b7063f9ea238b0f411d7516a142951ea249fec"
     end
   end
   license "GPL-3.0-or-later"
